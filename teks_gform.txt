@@ -1,0 +1,409 @@
+================================================================================
+SECTION: Q01 pengembangan sistem informasi
+DESKRIPSI SECTION: Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+--------------------------------------------------------------------------------
+[Pertanyaan Familiaritas] Q01 | Seberapa familiar Anda dengan topik ini?
+
+[Blok Teks] Daftar A
+1. Mini Tinjauan Siklus Hidup Perangkat Lunak (2021)
+Penulis: Salbiah Siregar
+Abstrak · Perkembangan teknologi mempengaruhi sistem informasi banyaknya perubahan yang terjadi membuat beberapa sistem harus melakukan perubahan dan pengembangan yang signifikan.SDLC (System Development Life Cycle ,siklus hidup pengembangan sistem) dalam rekayasa siste ...
+
+2. REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS (2023)
+Penulis: A. M. (Aisyah ) Dawis, Putra Y. W. (Yusuf ) Setiya, F. (Fitria) Fitria, D. (Dini ) Hamidin, S. N. (Syifa ) Yutia, M. (Maniah) Maniah, N. R. (Neneng ) Feta, D. W. (Dea ) Rahma, F. (Fauzan ) Natsir
+Abstrak · Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+3. REKAYASA PERANGKAT LUNAK UNTUK MENGELOLA SISTEM ADMINISTRASI TRANSAKSI PADA RED GRAF GRIYA PRINTING SEMARANG (2012)
+Penulis: Chandra Edy F
+Abstrak · Red Graf Griya Printing Semarang adalah perusahaan yang bergerak di bidang advertising. Selama ini di dalam pengelolaan data penjualan dilakukan sistem manual, sehingga sering terjadi kesalahan akibat faktor kesalahan manusia dan keterlambatan di dalam pembuat ...
+
+4. PENGEMBANGAN SISTEM PEMESANAN LAPANGAN FUTSAL BERBASIS WEB DENGAN PENDEKATAN REKAYASA PERANGKAT LUNAK (2025)
+Penulis: Ruth Amelia Vega S. Meliala, Anwar Shaleh Lbn Gaol, Salsa Nabila Harahap, Putri Tasya Agustina Tampubolon, Adidtya Perdana
+Abstrak · Digitalisasi berbagai layanan, seperti sistem pemesanan fasilitas olahraga, telah didorong oleh kemajuan teknologi informasi dan komunikasi (TIK). Tujuan dari penelitian ini adalah untuk membuat sistem pemesanan lapangan futsal yang efektif dan mudah digunakan ...
+
+5. REKAYASA PERANGKAT LUNAK "Siklus Hidup Rekayasa Perangkat Lunak" (2024)
+Penulis: A. S. (Ade ) Wati, M. (Mariana ) Purba, L. (Lemi ) Iryani, Nia Umilizah
+Abstrak · Rekayasan Perangkat lunak merupakan sebuah alur dalam proses pembangunan sistem informasi, aplikasi dan teknologi lainya. Dalam Rekayasa Perangkat lunak, memberikan alur siklus dari pengembangan sebuah sistem maupun teknologi. Dalam buku ini membahas mengenai  ...
+
+[Blok Teks] Daftar B
+1. Mini Tinjauan Siklus Hidup Perangkat Lunak (2021)
+Penulis: Salbiah Siregar
+Abstrak · Perkembangan teknologi mempengaruhi sistem informasi banyaknya perubahan yang terjadi membuat beberapa sistem harus melakukan perubahan dan pengembangan yang signifikan.SDLC (System Development Life Cycle ,siklus hidup pengembangan sistem) dalam rekayasa siste ...
+
+2. REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS (2023)
+Penulis: A. M. (Aisyah ) Dawis, Putra Y. W. (Yusuf ) Setiya, F. (Fitria) Fitria, D. (Dini ) Hamidin, S. N. (Syifa ) Yutia, M. (Maniah) Maniah, N. R. (Neneng ) Feta, D. W. (Dea ) Rahma, F. (Fauzan ) Natsir
+Abstrak · Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+3. PENGEMBANGAN SISTEM PEMESANAN LAPANGAN FUTSAL BERBASIS WEB DENGAN PENDEKATAN REKAYASA PERANGKAT LUNAK (2025)
+Penulis: Ruth Amelia Vega S. Meliala, Anwar Shaleh Lbn Gaol, Salsa Nabila Harahap, Putri Tasya Agustina Tampubolon, Adidtya Perdana
+Abstrak · Digitalisasi berbagai layanan, seperti sistem pemesanan fasilitas olahraga, telah didorong oleh kemajuan teknologi informasi dan komunikasi (TIK). Tujuan dari penelitian ini adalah untuk membuat sistem pemesanan lapangan futsal yang efektif dan mudah digunakan ...
+
+4. SISTEM INFORMASI ADMINISTRASI KEUANGAN BERBASIS WEB DI SMK NEGERI 2 SEMARANG JURUSAN REKAYASA PERANGKAT LUNAK (2011)
+Penulis: Mei Ambar Kurniawati
+Abstrak · Tujuan penulisan adalah menganalisa sistem informasi adminstrasi keuangan pada SMK N 2 Semarang. Metode analisa menggunakan metode pengumpulan data dan menganalisa secara teoritis sistem informasi administrasi keuangan di SMK N 2. Kemudian melakukan wawancara  ...
+
+5. REKAYASA PERANGKAT LUNAK UNTUK MENGELOLA SISTEM ADMINISTRASI TRANSAKSI PADA RED GRAF GRIYA PRINTING SEMARANG (2012)
+Penulis: Chandra Edy F
+Abstrak · Red Graf Griya Printing Semarang adalah perusahaan yang bergerak di bidang advertising. Selama ini di dalam pengelolaan data penjualan dilakukan sistem manual, sehingga sering terjadi kesalahan akibat faktor kesalahan manusia dan keterlambatan di dalam pembuat ...
+
+[Pertanyaan Relevansi per Dokumen -> Opsi: Relevan / Tidak relevan]
+
+Judul Soal : Q01 | 140 | Mini Tinjauan Siklus Hidup Perangkat Lunak
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Perkembangan teknologi mempengaruhi sistem informasi banyaknya perubahan yang terjadi membuat beberapa sistem harus melakukan perubahan dan pengembangan yang signifikan.SDLC (System Development Life Cycle ,siklus hidup pengembangan sistem) dalam rekayasa siste ...
+
+Judul Soal : Q01 | 168 | REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+Judul Soal : Q01 | 127 | REKAYASA PERANGKAT LUNAK UNTUK MENGELOLA SISTEM ADMINISTRASI TRANSAKSI PADA RED GRAF GRIYA PRINTING SEMARANG
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Red Graf Griya Printing Semarang adalah perusahaan yang bergerak di bidang advertising. Selama ini di dalam pengelolaan data penjualan dilakukan sistem manual, sehingga sering terjadi kesalahan akibat faktor kesalahan manusia dan keterlambatan di dalam pembuat ...
+
+Judul Soal : Q01 | 131 | PENGEMBANGAN SISTEM PEMESANAN LAPANGAN FUTSAL BERBASIS WEB DENGAN PENDEKATAN REKAYASA PERANGKAT LUNAK
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Digitalisasi berbagai layanan, seperti sistem pemesanan fasilitas olahraga, telah didorong oleh kemajuan teknologi informasi dan komunikasi (TIK). Tujuan dari penelitian ini adalah untuk membuat sistem pemesanan lapangan futsal yang efektif dan mudah digunakan ...
+
+Judul Soal : Q01 | 114 | REKAYASA PERANGKAT LUNAK "Siklus Hidup Rekayasa Perangkat Lunak"
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Rekayasan Perangkat lunak merupakan sebuah alur dalam proses pembangunan sistem informasi, aplikasi dan teknologi lainya. Dalam Rekayasa Perangkat lunak, memberikan alur siklus dari pengembangan sebuah sistem maupun teknologi. Dalam buku ini membahas mengenai  ...
+
+Judul Soal : Q01 | 110 | SISTEM INFORMASI ADMINISTRASI KEUANGAN BERBASIS WEB DI SMK NEGERI 2 SEMARANG JURUSAN REKAYASA PERANGKAT LUNAK
+Deskripsi  : Saya mencari metode atau studi pengembangan maupun perancangan sistem informasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Tujuan penulisan adalah menganalisa sistem informasi adminstrasi keuangan pada SMK N 2 Semarang. Metode analisa menggunakan metode pengumpulan data dan menganalisa secara teoritis sistem informasi administrasi keuangan di SMK N 2. Kemudian melakukan wawancara  ...
+
+[Penutup 1] Q01 | Daftar mana yang lebih membantu?
+[Penutup 2] Q01 | Alasan pilihan Anda (opsional)
+
+================================================================================
+SECTION: Q02 rekayasa perangkat lunak agile
+DESKRIPSI SECTION: Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+--------------------------------------------------------------------------------
+[Pertanyaan Familiaritas] Q02 | Seberapa familiar Anda dengan topik ini?
+
+[Blok Teks] Daftar A
+1. Rekayasa Perangkat Lunak (2010)
+Penulis: Janner Simarmata
+Abstrak · erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+2. RANCANG BANGUN AGILE BUSINESS INTEGRATION TECHNOLOGY SEBAGAI SISTEM MANAJEMEN PROYEK REKAYASA PERANGKAT LUNAK (2009)
+Penulis: Bagus Mahendra Wicaksono
+Abstrak · Pengembangan sistem informasi adalah bagian dari program besar menata strategi, proses dan pengembangan yang perlu dilakukan secara terpadu dengan proses bisnis perusahaan. Hal ini terkadang sulit diterima, karena secara umum pengembangan teknologi informasi ( ...
+
+3. Analisis dan Perancangan Perangkat Lunak (2026)
+Penulis: N. (Nur) Aminudin, N. (Nurul) Hidayat, N. (Ningsiah) Ningsiah, D. (Dita) Septasari, Ikna Awaliyani
+Abstrak · Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+4. EKSPLORASI DAN IMPLEMENTASI UNIFIED APPROACH DALAM PERANCANGAN SISTEM INFORMASI : STUDI KASUS SISTEM RESERVASI HOTEL (2002)
+Penulis: Fajar Baskoro, Waskitho Wibisono
+Abstrak · Perancangan perangkat lunak merupakan tahapan yang penting di dalam rekayasa perangkat lunak. Pemilihan perangkat perancangan yang dapat membantu memodelkan perangkat lunak menentukan kemudahan spesifikasi, implementasi, visualisasi, pengujian, dan dokumentasi ...
+
+5. REKAYASA PERANGKAT LUNAK "Siklus Hidup Rekayasa Perangkat Lunak" (2024)
+Penulis: A. S. (Ade ) Wati, M. (Mariana ) Purba, L. (Lemi ) Iryani, Nia Umilizah
+Abstrak · Rekayasan Perangkat lunak merupakan sebuah alur dalam proses pembangunan sistem informasi, aplikasi dan teknologi lainya. Dalam Rekayasa Perangkat lunak, memberikan alur siklus dari pengembangan sebuah sistem maupun teknologi. Dalam buku ini membahas mengenai  ...
+
+[Blok Teks] Daftar B
+1. RANCANG BANGUN AGILE BUSINESS INTEGRATION TECHNOLOGY SEBAGAI SISTEM MANAJEMEN PROYEK REKAYASA PERANGKAT LUNAK (2009)
+Penulis: Bagus Mahendra Wicaksono
+Abstrak · Pengembangan sistem informasi adalah bagian dari program besar menata strategi, proses dan pengembangan yang perlu dilakukan secara terpadu dengan proses bisnis perusahaan. Hal ini terkadang sulit diterima, karena secara umum pengembangan teknologi informasi ( ...
+
+2. Analisis dan Perancangan Perangkat Lunak (2026)
+Penulis: N. (Nur) Aminudin, N. (Nurul) Hidayat, N. (Ningsiah) Ningsiah, D. (Dita) Septasari, Ikna Awaliyani
+Abstrak · Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+3. Rekayasa Perangkat Lunak (2010)
+Penulis: Janner Simarmata
+Abstrak · erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+4. Analisis Pemilihan Penerapan Proyek Metodologi Pengembangan Rekayasa Perangkat Lunak (2017)
+Penulis: Darmawan Setiya Budi, Taghfirul Azhima Yoga Siswa, Heri Abijono
+Abstrak · Metodologi merupakan kerangka pijakan utama dalam perancangan dan pengembangan perangkat lunak profesional untuk menghasilkan sebuah sistem informasi yang sesuai dengan kebutuhan bisnis sebuah organisasi. Keberhasilan pengembangan perangkat lunak bergantung pa ...
+
+5. REKAYASA PERANGKAT LUNAK "Siklus Hidup Rekayasa Perangkat Lunak" (2024)
+Penulis: A. S. (Ade ) Wati, M. (Mariana ) Purba, L. (Lemi ) Iryani, Nia Umilizah
+Abstrak · Rekayasan Perangkat lunak merupakan sebuah alur dalam proses pembangunan sistem informasi, aplikasi dan teknologi lainya. Dalam Rekayasa Perangkat lunak, memberikan alur siklus dari pengembangan sebuah sistem maupun teknologi. Dalam buku ini membahas mengenai  ...
+
+[Pertanyaan Relevansi per Dokumen -> Opsi: Relevan / Tidak relevan]
+
+Judul Soal : Q02 | 111 | Rekayasa Perangkat Lunak
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+Judul Soal : Q02 | 128 | RANCANG BANGUN AGILE BUSINESS INTEGRATION TECHNOLOGY SEBAGAI SISTEM MANAJEMEN PROYEK REKAYASA PERANGKAT LUNAK
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Pengembangan sistem informasi adalah bagian dari program besar menata strategi, proses dan pengembangan yang perlu dilakukan secara terpadu dengan proses bisnis perusahaan. Hal ini terkadang sulit diterima, karena secara umum pengembangan teknologi informasi ( ...
+
+Judul Soal : Q02 | 130 | Analisis dan Perancangan Perangkat Lunak
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+Judul Soal : Q02 | 160 | EKSPLORASI DAN IMPLEMENTASI UNIFIED APPROACH DALAM PERANCANGAN SISTEM INFORMASI : STUDI KASUS SISTEM RESERVASI HOTEL
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Perancangan perangkat lunak merupakan tahapan yang penting di dalam rekayasa perangkat lunak. Pemilihan perangkat perancangan yang dapat membantu memodelkan perangkat lunak menentukan kemudahan spesifikasi, implementasi, visualisasi, pengujian, dan dokumentasi ...
+
+Judul Soal : Q02 | 114 | REKAYASA PERANGKAT LUNAK "Siklus Hidup Rekayasa Perangkat Lunak"
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Rekayasan Perangkat lunak merupakan sebuah alur dalam proses pembangunan sistem informasi, aplikasi dan teknologi lainya. Dalam Rekayasa Perangkat lunak, memberikan alur siklus dari pengembangan sebuah sistem maupun teknologi. Dalam buku ini membahas mengenai  ...
+
+Judul Soal : Q02 | 135 | Analisis Pemilihan Penerapan Proyek Metodologi Pengembangan Rekayasa Perangkat Lunak
+Deskripsi  : Saya mencari penerapan metode agile atau manajemen proyek dalam rekayasa perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Metodologi merupakan kerangka pijakan utama dalam perancangan dan pengembangan perangkat lunak profesional untuk menghasilkan sebuah sistem informasi yang sesuai dengan kebutuhan bisnis sebuah organisasi. Keberhasilan pengembangan perangkat lunak bergantung pa ...
+
+[Penutup 1] Q02 | Daftar mana yang lebih membantu?
+[Penutup 2] Q02 | Alasan pilihan Anda (opsional)
+
+================================================================================
+SECTION: Q03 pengujian perangkat lunak
+DESKRIPSI SECTION: Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+--------------------------------------------------------------------------------
+[Pertanyaan Familiaritas] Q03 | Seberapa familiar Anda dengan topik ini?
+
+[Blok Teks] Daftar A
+1. Rekayasa Perangkat Lunak (2010)
+Penulis: Janner Simarmata
+Abstrak · erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+2. EKSPLORASI DAN IMPLEMENTASI UNIFIED APPROACH DALAM PERANCANGAN SISTEM INFORMASI : STUDI KASUS SISTEM RESERVASI HOTEL (2002)
+Penulis: Fajar Baskoro, Waskitho Wibisono
+Abstrak · Perancangan perangkat lunak merupakan tahapan yang penting di dalam rekayasa perangkat lunak. Pemilihan perangkat perancangan yang dapat membantu memodelkan perangkat lunak menentukan kemudahan spesifikasi, implementasi, visualisasi, pengujian, dan dokumentasi ...
+
+3. ANALISIS PENGUJIAN SISTEM INFORMASI WEBSITE E-COMMERCE MANIES GROUP MENGGUNAKAN METODE BLACKBOX FUNCTIONAL TESTING (2019)
+Penulis: Sri Anardani, Andi Rahman Putera
+Abstrak · Tahap pengujian sistem merupakan bagian dari siklus tahapan rekayasa perangkat lunak yang bertujun untuk menemukan kesalahan dari perangkat lunak yang telah dibangun. Pada penelitian ini diterapkan pengujian terhadap website E-commerce milik Manies Group yang  ...
+
+4. REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS (2023)
+Penulis: A. M. (Aisyah ) Dawis, Putra Y. W. (Yusuf ) Setiya, F. (Fitria) Fitria, D. (Dini ) Hamidin, S. N. (Syifa ) Yutia, M. (Maniah) Maniah, N. R. (Neneng ) Feta, D. W. (Dea ) Rahma, F. (Fauzan ) Natsir
+Abstrak · Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+5. Analisis dan Perancangan Perangkat Lunak (2026)
+Penulis: N. (Nur) Aminudin, N. (Nurul) Hidayat, N. (Ningsiah) Ningsiah, D. (Dita) Septasari, Ikna Awaliyani
+Abstrak · Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+[Blok Teks] Daftar B
+1. Rekayasa Perangkat Lunak (2010)
+Penulis: Janner Simarmata
+Abstrak · erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+2. ANALISIS PENGUJIAN SISTEM INFORMASI WEBSITE E-COMMERCE MANIES GROUP MENGGUNAKAN METODE BLACKBOX FUNCTIONAL TESTING (2019)
+Penulis: Sri Anardani, Andi Rahman Putera
+Abstrak · Tahap pengujian sistem merupakan bagian dari siklus tahapan rekayasa perangkat lunak yang bertujun untuk menemukan kesalahan dari perangkat lunak yang telah dibangun. Pada penelitian ini diterapkan pengujian terhadap website E-commerce milik Manies Group yang  ...
+
+3. REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS (2023)
+Penulis: A. M. (Aisyah ) Dawis, Putra Y. W. (Yusuf ) Setiya, F. (Fitria) Fitria, D. (Dini ) Hamidin, S. N. (Syifa ) Yutia, M. (Maniah) Maniah, N. R. (Neneng ) Feta, D. W. (Dea ) Rahma, F. (Fauzan ) Natsir
+Abstrak · Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+4. EKSPLORASI DAN IMPLEMENTASI UNIFIED APPROACH DALAM PERANCANGAN SISTEM INFORMASI : STUDI KASUS SISTEM RESERVASI HOTEL (2002)
+Penulis: Fajar Baskoro, Waskitho Wibisono
+Abstrak · Perancangan perangkat lunak merupakan tahapan yang penting di dalam rekayasa perangkat lunak. Pemilihan perangkat perancangan yang dapat membantu memodelkan perangkat lunak menentukan kemudahan spesifikasi, implementasi, visualisasi, pengujian, dan dokumentasi ...
+
+5. APLIKASI GRAF DALAM REKAYASA PERANGKAT LUNAK (2017)
+Penulis: Tri Sutrisno
+Abstrak · Dalam makalah ini akan dibahas terkait peranan graf dalam rekayasa perangkat lunak, khususnya dalam pengujian progam. Pengujian progam yang digunakan adalah pengujian White Boxmenggunakan pengujian jalur dasar (basis path testing). Langkah pertama adalah mengg ...
+
+[Pertanyaan Relevansi per Dokumen -> Opsi: Relevan / Tidak relevan]
+
+Judul Soal : Q03 | 111 | Rekayasa Perangkat Lunak
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+erbicara tentang rekayasa perangkat lunak (software engineering) bukanlah berbicara tentang bahasa pemrograman untuk membangun sebuah perangkat lunak. Rekayasa Perangkat Lunak atau RPL adalah suatu bidang profesi yang mendalami cara-cara pengembangan perangkat ...
+
+Judul Soal : Q03 | 160 | EKSPLORASI DAN IMPLEMENTASI UNIFIED APPROACH DALAM PERANCANGAN SISTEM INFORMASI : STUDI KASUS SISTEM RESERVASI HOTEL
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Perancangan perangkat lunak merupakan tahapan yang penting di dalam rekayasa perangkat lunak. Pemilihan perangkat perancangan yang dapat membantu memodelkan perangkat lunak menentukan kemudahan spesifikasi, implementasi, visualisasi, pengujian, dan dokumentasi ...
+
+Judul Soal : Q03 | 175 | ANALISIS PENGUJIAN SISTEM INFORMASI WEBSITE E-COMMERCE MANIES GROUP MENGGUNAKAN METODE BLACKBOX FUNCTIONAL TESTING
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Tahap pengujian sistem merupakan bagian dari siklus tahapan rekayasa perangkat lunak yang bertujun untuk menemukan kesalahan dari perangkat lunak yang telah dibangun. Pada penelitian ini diterapkan pengujian terhadap website E-commerce milik Manies Group yang  ...
+
+Judul Soal : Q03 | 168 | REKAYASA PERANGKAT LUNAK PANDUAN PRAKTIS UNTUK PENGEMBANGAN APLIKASI BERKUALITAS
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Rekayasa perangkat lunak memberikan gambaran yang komprehensif mengenai suatu disiplin ilmu dengan melibatkan desain, pengembangan, dan pemeliharaan perangkat lunak. Terdapat berbagai macam jenis dan model untuk proses pengembangan perangkat lunak, dan setiap  ...
+
+Judul Soal : Q03 | 130 | Analisis dan Perancangan Perangkat Lunak
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+Judul Soal : Q03 | 192 | APLIKASI GRAF DALAM REKAYASA PERANGKAT LUNAK
+Deskripsi  : Saya mencari teknik evaluasi atau pengujian kualitas pada perangkat lunak.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Dalam makalah ini akan dibahas terkait peranan graf dalam rekayasa perangkat lunak, khususnya dalam pengujian progam. Pengujian progam yang digunakan adalah pengujian White Boxmenggunakan pengujian jalur dasar (basis path testing). Langkah pertama adalah mengg ...
+
+[Penutup 1] Q03 | Daftar mana yang lebih membantu?
+[Penutup 2] Q03 | Alasan pilihan Anda (opsional)
+
+================================================================================
+SECTION: Q04 sistem pendukung keputusan
+DESKRIPSI SECTION: Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+--------------------------------------------------------------------------------
+[Pertanyaan Familiaritas] Q04 | Seberapa familiar Anda dengan topik ini?
+
+[Blok Teks] Daftar A
+1. Rekayasa Perangkat Lunak Pengenal Binatang Menggunakan Metode CART (2020)
+Penulis: Yusup Jauhari Shandi
+Abstrak · Semakin berkembangnya teknologi informasi, menyebabkan kebutuhan akan informasi sudah tidak lagi membutuhkan alat peraga. Berbagai bentuk informasi terhadap objek atau benda yang ditemukan ingin langsung didapatkan, akan tetapi masalah seringkali muncul karena ...
+
+2. Sistem Rekomendasi Peran Karir Mahasiswa Rekayasa Perangkat Lunak Dengan Metode Simple Multi Attribute Rating Technique Exploiting Rank (SMARTER) (2026)
+Penulis: Nofia Zuriatin, Fajar Ratnawati
+Abstrak · Mahasiswa Program Studi Rekayasa Perangkat Lunak (RPL) sering mengalami kesulitan dalam menentukan peran karir yang sesuai dengan minat dan kemampuan yang dimiliki. Permasalahan ini disebabkan oleh keterbatasan informasi serta belum tersedianya sistem pendukun ...
+
+3. USER CHARACTERTISTIC REKAYASA PERANGKAT LUNAK DISASTER SPATIAL LEARNING BAGI SISWA SMA DAERAH BENCANA KABUPATEN MALANG (2026)
+Penulis: Editor CIASTECH, M Susilowati, Lauw Aaron Christoperus Prayogo, Budi Handoyo
+Abstrak · Penelitian ini berawal dari kebutuhan mitra dalam mengadopsi teknologi sebagai pendukung pembelajaran matapelajaran Geografi sekaligus bentuk mitigasi penanggulangan bencana alam. Hal ini sejalan dengan konsep Disaster Spatial Leraning (DSL) yang efektif dapat ...
+
+4. REKAYASA PERANGKAT LUNAK UNTUK MENGELOLA SISTEM ADMINISTRASI TRANSAKSI PADA RED GRAF GRIYA PRINTING SEMARANG (2012)
+Penulis: Chandra Edy F
+Abstrak · Red Graf Griya Printing Semarang adalah perusahaan yang bergerak di bidang advertising. Selama ini di dalam pengelolaan data penjualan dilakukan sistem manual, sehingga sering terjadi kesalahan akibat faktor kesalahan manusia dan keterlambatan di dalam pembuat ...
+
+5. SISTEM INFORMASI ADMINISTRASI KREDIT PADA PT. CAHAYA AGUNG (2013)
+Penulis: Robi Korniyawan
+Abstrak · Telah dibuat Sistem Informasi Manajemen yang berbasis Komputer untuk Transaksi Penjualan dan Administrasi Kredit. Masalah-masalah yang bersifat manual dapat diatasi dengan menerapkan aplikasi Transaksi Penjualan dan Administrasi Kredit. Metode Perancangan Sist ...
+
+[Blok Teks] Daftar B
+1. Rekayasa Perangkat Lunak Pengenal Binatang Menggunakan Metode CART (2020)
+Penulis: Yusup Jauhari Shandi
+Abstrak · Semakin berkembangnya teknologi informasi, menyebabkan kebutuhan akan informasi sudah tidak lagi membutuhkan alat peraga. Berbagai bentuk informasi terhadap objek atau benda yang ditemukan ingin langsung didapatkan, akan tetapi masalah seringkali muncul karena ...
+
+2. Sistem Pendukung Keputusan Peminatan Jurusan Rekayasa Perangkat Lunak Dan Sistem Informasi Manajemen Pada Prodi Teknik Informatika Universitas Pamulang ( Hasil Penelitian Dosen UNPAM ) (2015)
+Penulis: Joko Trianto
+Abstrak · Program studi teknik informatika universitas pamulang, merupakan salah satu yang menjadi tren pada era saaat ini. Sehingga memiliki jumlah mahasiswa yang berlebih.dalam jumlah yang banyak maka muncul sebauah masalah baru , yaitu memeilih bukan berdasarkan kema ...
+
+3. Sistem Rekomendasi Peran Karir Mahasiswa Rekayasa Perangkat Lunak Dengan Metode Simple Multi Attribute Rating Technique Exploiting Rank (SMARTER) (2026)
+Penulis: Nofia Zuriatin, Fajar Ratnawati
+Abstrak · Mahasiswa Program Studi Rekayasa Perangkat Lunak (RPL) sering mengalami kesulitan dalam menentukan peran karir yang sesuai dengan minat dan kemampuan yang dimiliki. Permasalahan ini disebabkan oleh keterbatasan informasi serta belum tersedianya sistem pendukun ...
+
+4. USER CHARACTERTISTIC REKAYASA PERANGKAT LUNAK DISASTER SPATIAL LEARNING BAGI SISWA SMA DAERAH BENCANA KABUPATEN MALANG (2026)
+Penulis: Editor CIASTECH, M Susilowati, Lauw Aaron Christoperus Prayogo, Budi Handoyo
+Abstrak · Penelitian ini berawal dari kebutuhan mitra dalam mengadopsi teknologi sebagai pendukung pembelajaran matapelajaran Geografi sekaligus bentuk mitigasi penanggulangan bencana alam. Hal ini sejalan dengan konsep Disaster Spatial Leraning (DSL) yang efektif dapat ...
+
+5. SISTEM INFORMASI ADMINISTRASI KREDIT PADA PT. CAHAYA AGUNG (2013)
+Penulis: Robi Korniyawan
+Abstrak · Telah dibuat Sistem Informasi Manajemen yang berbasis Komputer untuk Transaksi Penjualan dan Administrasi Kredit. Masalah-masalah yang bersifat manual dapat diatasi dengan menerapkan aplikasi Transaksi Penjualan dan Administrasi Kredit. Metode Perancangan Sist ...
+
+[Pertanyaan Relevansi per Dokumen -> Opsi: Relevan / Tidak relevan]
+
+Judul Soal : Q04 | 185 | Rekayasa Perangkat Lunak Pengenal Binatang Menggunakan Metode CART
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Semakin berkembangnya teknologi informasi, menyebabkan kebutuhan akan informasi sudah tidak lagi membutuhkan alat peraga. Berbagai bentuk informasi terhadap objek atau benda yang ditemukan ingin langsung didapatkan, akan tetapi masalah seringkali muncul karena ...
+
+Judul Soal : Q04 | 149 | Sistem Rekomendasi Peran Karir Mahasiswa Rekayasa Perangkat Lunak Dengan Metode Simple Multi Attribute Rating Technique Exploiting Rank (SMARTER)
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Mahasiswa Program Studi Rekayasa Perangkat Lunak (RPL) sering mengalami kesulitan dalam menentukan peran karir yang sesuai dengan minat dan kemampuan yang dimiliki. Permasalahan ini disebabkan oleh keterbatasan informasi serta belum tersedianya sistem pendukun ...
+
+Judul Soal : Q04 | 147 | USER CHARACTERTISTIC REKAYASA PERANGKAT LUNAK DISASTER SPATIAL LEARNING BAGI SISWA SMA DAERAH BENCANA KABUPATEN MALANG
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Penelitian ini berawal dari kebutuhan mitra dalam mengadopsi teknologi sebagai pendukung pembelajaran matapelajaran Geografi sekaligus bentuk mitigasi penanggulangan bencana alam. Hal ini sejalan dengan konsep Disaster Spatial Leraning (DSL) yang efektif dapat ...
+
+Judul Soal : Q04 | 127 | REKAYASA PERANGKAT LUNAK UNTUK MENGELOLA SISTEM ADMINISTRASI TRANSAKSI PADA RED GRAF GRIYA PRINTING SEMARANG
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Red Graf Griya Printing Semarang adalah perusahaan yang bergerak di bidang advertising. Selama ini di dalam pengelolaan data penjualan dilakukan sistem manual, sehingga sering terjadi kesalahan akibat faktor kesalahan manusia dan keterlambatan di dalam pembuat ...
+
+Judul Soal : Q04 | 189 | SISTEM INFORMASI ADMINISTRASI KREDIT PADA PT. CAHAYA AGUNG
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Telah dibuat Sistem Informasi Manajemen yang berbasis Komputer untuk Transaksi Penjualan dan Administrasi Kredit. Masalah-masalah yang bersifat manual dapat diatasi dengan menerapkan aplikasi Transaksi Penjualan dan Administrasi Kredit. Metode Perancangan Sist ...
+
+Judul Soal : Q04 | 113 | Sistem Pendukung Keputusan Peminatan Jurusan Rekayasa Perangkat Lunak Dan Sistem Informasi Manajemen Pada Prodi Teknik Informatika Universitas Pamulang ( Hasil Penelitian Dosen UNPAM )
+Deskripsi  : Saya mencari pemodelan atau implementasi sistem pendukung keputusan berbasis komputer.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Program studi teknik informatika universitas pamulang, merupakan salah satu yang menjadi tren pada era saaat ini. Sehingga memiliki jumlah mahasiswa yang berlebih.dalam jumlah yang banyak maka muncul sebauah masalah baru , yaitu memeilih bukan berdasarkan kema ...
+
+[Penutup 1] Q04 | Daftar mana yang lebih membantu?
+[Penutup 2] Q04 | Alasan pilihan Anda (opsional)
+
+================================================================================
+SECTION: Q05 perancangan basis data
+DESKRIPSI SECTION: Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+--------------------------------------------------------------------------------
+[Pertanyaan Familiaritas] Q05 | Seberapa familiar Anda dengan topik ini?
+
+[Blok Teks] Daftar A
+1. ANALISIS DAN DESAIN SISTEM INFORMASI RUMAH SAKIT XXX (2008)
+Penulis: Ir. Khakim Ghozali
+Abstrak · Beberapa rumah sakit telah mempunyai perangkat lunak sistem informasi rumah sakit, namun terdapat beberapa alasan yang menyebabkan pihak rumah sakit ingin memperbarui perangkat lunak yang lama, diantaranya adalah karena perangkat lunak yang lama sudah tidak se ...
+
+2. PEMODELAN UML UNTUK SISTEM INFORMASI PERSEWAAN ALAT PESTA (2021)
+Penulis: Rahman Abdillah
+Abstrak · Perancangan perangkat lunak menggunakan pemodelan UML telah banyak digunakan dikalangan praktisi dan akademisi. Salah satu kelebihan dari penggunaan diagram UML adalah fleksibilitas dan dapat menggambarkan sistem perangkat lunak lebih rinci dan detail. Dalam a ...
+
+3. APLIKASI GRAF DALAM REKAYASA PERANGKAT LUNAK (2017)
+Penulis: Tri Sutrisno
+Abstrak · Dalam makalah ini akan dibahas terkait peranan graf dalam rekayasa perangkat lunak, khususnya dalam pengujian progam. Pengujian progam yang digunakan adalah pengujian White Boxmenggunakan pengujian jalur dasar (basis path testing). Langkah pertama adalah mengg ...
+
+4. Analisis dan Perancangan Perangkat Lunak (2026)
+Penulis: N. (Nur) Aminudin, N. (Nurul) Hidayat, N. (Ningsiah) Ningsiah, D. (Dita) Septasari, Ikna Awaliyani
+Abstrak · Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+5. Perancangan Perangkat Lunak Sistem Informasi Rekam Medis Berbasis Client-Server Studi Kasus Klinik Cipanas (2016)
+Penulis: Ivan Muhammad Hanif, Leni Fitriani
+Abstrak · - Perancangan aplikasi rekayasa perangkat lunak sistem informasi rekam medis berbasis client-server di klinik cipanas adalah pengaplikasian dari sistem terkomputerisasi dalam bidang teknologi informasi. Perusahaan, klinik, pemerintah saat ini sangat mengutamak ...
+
+[Blok Teks] Daftar B
+1. ANALISIS DAN DESAIN SISTEM INFORMASI RUMAH SAKIT XXX (2008)
+Penulis: Ir. Khakim Ghozali
+Abstrak · Beberapa rumah sakit telah mempunyai perangkat lunak sistem informasi rumah sakit, namun terdapat beberapa alasan yang menyebabkan pihak rumah sakit ingin memperbarui perangkat lunak yang lama, diantaranya adalah karena perangkat lunak yang lama sudah tidak se ...
+
+2. APLIKASI GRAF DALAM REKAYASA PERANGKAT LUNAK (2017)
+Penulis: Tri Sutrisno
+Abstrak · Dalam makalah ini akan dibahas terkait peranan graf dalam rekayasa perangkat lunak, khususnya dalam pengujian progam. Pengujian progam yang digunakan adalah pengujian White Boxmenggunakan pengujian jalur dasar (basis path testing). Langkah pertama adalah mengg ...
+
+3. Analisis dan Perancangan Perangkat Lunak (2026)
+Penulis: N. (Nur) Aminudin, N. (Nurul) Hidayat, N. (Ningsiah) Ningsiah, D. (Dita) Septasari, Ikna Awaliyani
+Abstrak · Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+4. Perancangan Perangkat Lunak Sistem Informasi Rekam Medis Berbasis Client-Server Studi Kasus Klinik Cipanas (2016)
+Penulis: Ivan Muhammad Hanif, Leni Fitriani
+Abstrak · - Perancangan aplikasi rekayasa perangkat lunak sistem informasi rekam medis berbasis client-server di klinik cipanas adalah pengaplikasian dari sistem terkomputerisasi dalam bidang teknologi informasi. Perusahaan, klinik, pemerintah saat ini sangat mengutamak ...
+
+5. PEMODELAN UML UNTUK SISTEM INFORMASI PERSEWAAN ALAT PESTA (2021)
+Penulis: Rahman Abdillah
+Abstrak · Perancangan perangkat lunak menggunakan pemodelan UML telah banyak digunakan dikalangan praktisi dan akademisi. Salah satu kelebihan dari penggunaan diagram UML adalah fleksibilitas dan dapat menggambarkan sistem perangkat lunak lebih rinci dan detail. Dalam a ...
+
+[Pertanyaan Relevansi per Dokumen -> Opsi: Relevan / Tidak relevan]
+
+Judul Soal : Q05 | 159 | ANALISIS DAN DESAIN SISTEM INFORMASI RUMAH SAKIT XXX
+Deskripsi  : Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Beberapa rumah sakit telah mempunyai perangkat lunak sistem informasi rumah sakit, namun terdapat beberapa alasan yang menyebabkan pihak rumah sakit ingin memperbarui perangkat lunak yang lama, diantaranya adalah karena perangkat lunak yang lama sudah tidak se ...
+
+Judul Soal : Q05 | 195 | PEMODELAN UML UNTUK SISTEM INFORMASI PERSEWAAN ALAT PESTA
+Deskripsi  : Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Perancangan perangkat lunak menggunakan pemodelan UML telah banyak digunakan dikalangan praktisi dan akademisi. Salah satu kelebihan dari penggunaan diagram UML adalah fleksibilitas dan dapat menggambarkan sistem perangkat lunak lebih rinci dan detail. Dalam a ...
+
+Judul Soal : Q05 | 192 | APLIKASI GRAF DALAM REKAYASA PERANGKAT LUNAK
+Deskripsi  : Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Dalam makalah ini akan dibahas terkait peranan graf dalam rekayasa perangkat lunak, khususnya dalam pengujian progam. Pengujian progam yang digunakan adalah pengujian White Boxmenggunakan pengujian jalur dasar (basis path testing). Langkah pertama adalah mengg ...
+
+Judul Soal : Q05 | 130 | Analisis dan Perancangan Perangkat Lunak
+Deskripsi  : Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+Buku Analisis dan Perancangan Perangkat Lunak membahas secara komprehensif konsep, metode, dan praktik rekayasa perangkat lunak sebagai disiplin ilmiah dan bidang profesional yang strategis dalam era transformasi digital. Buku ini dirancang untuk membantu pemb ...
+
+Judul Soal : Q05 | 125 | Perancangan Perangkat Lunak Sistem Informasi Rekam Medis Berbasis Client-Server Studi Kasus Klinik Cipanas
+Deskripsi  : Saya mencari konsep atau implementasi perancangan struktur basis data untuk aplikasi.
+Pilih Relevan jika isi makalah menjawab maksud pencarian.
+- Perancangan aplikasi rekayasa perangkat lunak sistem informasi rekam medis berbasis client-server di klinik cipanas adalah pengaplikasian dari sistem terkomputerisasi dalam bidang teknologi informasi. Perusahaan, klinik, pemerintah saat ini sangat mengutamak ...
+
+[Penutup 1] Q05 | Daftar mana yang lebih membantu?
+[Penutup 2] Q05 | Alasan pilihan Anda (opsional)
